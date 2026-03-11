@@ -1,0 +1,4 @@
+*.log
+*.bak
+hardening_backup_*/
+.DS_Store

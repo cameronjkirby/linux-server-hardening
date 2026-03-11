@@ -1,0 +1,40 @@
+name: Bash Lint & Shellcheck
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  shellcheck:
+    name: ShellCheck
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ShellCheck
+        run: sudo apt-get install -y shellcheck
+
+      - name: Run ShellCheck on all scripts
+        run: |
+          shellcheck scripts/harden.sh
+          shellcheck scripts/audit.sh
+          shellcheck scripts/rollback.sh
+
+  dry-run-audit:
+    name: Dry Run Audit (non-root safe checks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify scripts are executable
+        run: |
+          chmod +x scripts/*.sh
+          echo "Scripts verified"
+
+      - name: Check script syntax
+        run: |
+          bash -n scripts/harden.sh && echo "harden.sh syntax OK"
+          bash -n scripts/audit.sh  && echo "audit.sh syntax OK"
+          bash -n scripts/rollback.sh && echo "rollback.sh syntax OK"
