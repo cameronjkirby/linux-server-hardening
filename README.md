@@ -6,7 +6,7 @@
 ![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnu-bash&logoColor=white)
 ![CIS](https://img.shields.io/badge/Standard-CIS%20Benchmark-003087)
 ![License](https://img.shields.io/badge/License-MIT-blue)
-![CI](https://github.com/YOUR_USERNAME/linux-hardening/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Cameron Kirby/linux-hardening/actions/workflows/ci.yml/badge.svg)
 
 ---
 
