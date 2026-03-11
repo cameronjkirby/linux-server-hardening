@@ -2,7 +2,7 @@
 # =============================================================================
 # CIS Benchmark Linux Server Hardening Script
 # Compatible with: Ubuntu 20.04/22.04, Debian 11/12, RHEL/CentOS 8/9
-# Author: Your Name
+# Author: Cameron Kirby
 # Version: 1.0.0
 # =============================================================================
 
